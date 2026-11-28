@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T00:49:23.307Z",
-  "total": 15,
+  "updatedAt": "2026-11-28T14:43:25.529Z",
+  "total": 13,
   "vehicles": [
     {
       "title": "2015 Volkswagen Golf 2.0 TDI Match 5dr DSG HATCHBACK Diesel Automatic",
@@ -63,21 +63,6 @@
       ]
     },
     {
-      "title": "2013 Volkswagen Golf 1.6 TDI 105 SE 5dr HATCHBACK Diesel Manual",
-      "link": "https://www.ebay.co.uk/itm/198813788457",
-      "price": "£2,695.00",
-      "image": "stock-images/198813788457.jpg",
-      "subtitle": "service history cam belt done £20  rd tax year",
-      "description": "2014 VOLKSWAGEN GOLF 1.6 TDI Match 5dr mk7 £20 road tax years f service history ...",
-      "details": [
-        "2013",
-        "154,998 Miles",
-        "Hatchback",
-        "1598 ccm",
-        "Black"
-      ]
-    },
-    {
       "title": "2018 Citroen C3 Aircross 1.2 PureTech Flair 5dr MPV Petrol Manual",
       "link": "https://www.ebay.co.uk/itm/198808484588",
       "price": "£3,495.00",
@@ -90,21 +75,6 @@
         "MPV",
         "1199 ccm",
         "Blue"
-      ]
-    },
-    {
-      "title": "2013 Mercedes-Benz B Class B200 CDI BlueEFFICIENCY Sport 5dr MPV Diesel Manual",
-      "link": "https://www.ebay.co.uk/itm/198788139111",
-      "price": "£1,995.00",
-      "image": "stock-images/198788139111.jpg",
-      "subtitle": "Red, 141,121 Miles",
-      "description": "2013 MERCEDES-BENZ B CLASS B200 CDI Blue EFFICIENCY Sport 5dr SERVICE HISTORY 2 key....",
-      "details": [
-        "2013",
-        "141,121 Miles",
-        "MPV",
-        "1796 ccm",
-        "Red"
       ]
     },
     {
