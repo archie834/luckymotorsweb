@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T14:43:33.498Z",
-  "total": 13,
+  "updatedAt": "2026-11-29T23:28:40.634Z",
+  "total": 12,
   "vehicles": [
     {
       "title": "2015 Volkswagen Golf 2.0 TDI Match 5dr DSG HATCHBACK Diesel Automatic",
@@ -120,21 +120,6 @@
         "Hatchback",
         "1499 ccm",
         "White"
-      ]
-    },
-    {
-      "title": "2018 smart FORTWO COUPE 1.0 Passion 2dr COUPE Petrol Manual",
-      "link": "https://www.ebay.co.uk/itm/198754983722",
-      "price": "£2,250.00",
-      "image": "stock-images/198754983722.jpg",
-      "subtitle": "service history",
-      "description": "2018 SMART FORTWO COUPE 1.0 Passion 2dr Euro 6 included 2 keys service history 1...",
-      "details": [
-        "2018",
-        "119,619 Miles",
-        "Coupe",
-        "999 ccm",
-        "Black"
       ]
     },
     {
