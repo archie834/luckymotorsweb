@@ -1,20 +1,50 @@
 {
-  "updatedAt": "2026-11-30T17:43:38.271Z",
-  "total": 10,
+  "updatedAt": "2026-12-01T08:04:16.744Z",
+  "total": 8,
   "vehicles": [
     {
-      "title": "2015 Volkswagen Golf 2.0 TDI Match 5dr DSG HATCHBACK Diesel Automatic",
-      "link": "https://www.ebay.co.uk/itm/198824642439",
-      "price": "£3,450.00",
-      "image": "stock-images/198824642439.jpg",
-      "subtitle": "full service history cam belt done",
-      "description": "2015 VOLKSWAGEN GOLF 2.0 TDI Match 5dr DSG automatic mk7 £35 road tax years full...",
+      "title": "2017 Ford Mondeo 1.5 TDCi ECOnetic Titanium 5dr HATCHBACK Diesel Manual",
+      "link": "https://www.ebay.co.uk/itm/198836000024",
+      "price": "£2,995.00",
+      "image": "stock-images/198836000024.jpg",
+      "subtitle": "full service history cam belt been done £20 TAX",
+      "description": "2017 FORD MONDEO 1.5 TDCi ECOnetic Titanium 5dr £20 TAX years full service history...",
       "details": [
-        "2015",
-        "160,998 Miles",
+        "2017",
+        "155,998 Miles",
         "Hatchback",
-        "1968 ccm",
-        "Silver"
+        "1499 ccm",
+        "White"
+      ]
+    },
+    {
+      "title": "2017 BMW 3 Series 320d EfficientDynamics Plus 5dr ESTATE Diesel Manual",
+      "link": "https://www.ebay.co.uk/itm/198836000659",
+      "price": "£4,750.00",
+      "image": "stock-images/198836000659.jpg",
+      "subtitle": "full service history",
+      "description": "2017 BMW 3 SERIES 320d EfficientDynamics Plus 5dr drive spot on THE CAR DRIVES FAULTLESS...",
+      "details": [
+        "2017",
+        "132,178 Miles",
+        "Estate",
+        "1995 ccm",
+        "White"
+      ]
+    },
+    {
+      "title": "2016 Mercedes-Benz GLA GLA 200d AMG Line 5dr ESTATE Diesel Manual",
+      "link": "https://www.ebay.co.uk/itm/198835997598",
+      "price": "£5,995.00",
+      "image": "stock-images/198835997598.jpg",
+      "subtitle": "service history  £20 road tax Euro 6",
+      "description": "2016 MERCEDES-BENZ GLA GLA 200d AMG Line 5dr IT IS CHEAP TO RUN AND INSURE AND EVEN...",
+      "details": [
+        "2016",
+        "91,464 Miles",
+        "Estate",
+        "2143 ccm",
+        "Red"
       ]
     },
     {
@@ -87,69 +117,8 @@
       "details": [
         "2015",
         "101,232 Miles",
-        "MPV",
         "1997 ccm",
         "Grey"
-      ]
-    },
-    {
-      "title": "2017 Ford Mondeo 1.5 TDCi ECOnetic Titanium 5dr HATCHBACK Diesel Manual",
-      "link": "https://www.ebay.co.uk/itm/198760754890",
-      "price": "£2,995.00",
-      "image": "stock-images/198760754890.jpg",
-      "subtitle": "full service history  £20 road tax",
-      "description": "2017 FORD MONDEO 1.5 TDCi ECOnetic Titanium 5dr £20 TAX years full service history...",
-      "details": [
-        "2017",
-        "155,958 Miles",
-        "Hatchback",
-        "1499 ccm",
-        "White"
-      ]
-    },
-    {
-      "title": "2019 Citroen C3 Aircross 1.2 PureTech 130 Flair 5dr MPV Petrol Manual",
-      "link": "https://www.ebay.co.uk/itm/198742471881",
-      "price": "£3,995.00",
-      "image": "stock-images/198742471881.jpg",
-      "subtitle": "hpi clear drive spot on no fault",
-      "description": "2019 CITROEN C3 AIRCROSS 1.2 PureTech 130 Flair 5dr service history drive spot on...",
-      "details": [
-        "2019",
-        "103,577 Miles",
-        "MPV",
-        "1199 ccm",
-        "Beige"
-      ]
-    },
-    {
-      "title": "2017 Peugeot 3008 1.6 BlueHDi 120 Active 5dr HATCHBACK Diesel Manual",
-      "link": "https://www.ebay.co.uk/itm/198734497384",
-      "price": "£4,750.00",
-      "image": "stock-images/198734497384.jpg",
-      "subtitle": "ULEZ compliant",
-      "description": "2017 PEUGEOT 3008 1.6 BlueHDi 120 Active 5dr drive spot on THE CAR DRIVES FAULTLESS...",
-      "details": [
-        "2017",
-        "111,387 Miles",
-        "Hatchback",
-        "1560 ccm",
-        "Blue"
-      ]
-    },
-    {
-      "title": "2014 MINI HATCHBACK 1.5 Cooper D 3dr HATCHBACK Diesel Manual",
-      "link": "https://www.ebay.co.uk/itm/198754561876",
-      "price": "£2,450.00",
-      "image": "stock-images/198754561876.jpg",
-      "subtitle": "service history £20 rd tax Apple Car Play",
-      "description": "2014 MINI HATCHBACK 1.5 Cooper D 3drOnly £20 a year road tax will come with private...",
-      "details": [
-        "2014",
-        "103,151 Miles",
-        "Hatchback",
-        "1496 ccm",
-        "Blue"
       ]
     }
   ]
