@@ -1,7 +1,82 @@
 {
-  "updatedAt": "2026-12-01T08:04:16.744Z",
-  "total": 8,
+  "updatedAt": "2026-12-02T09:42:59.590Z",
+  "total": 13,
   "vehicles": [
+    {
+      "title": "2014 MINI HATCHBACK 1.5 Cooper D 3dr HATCHBACK Diesel Manual",
+      "link": "https://www.ebay.co.uk/itm/198837852071",
+      "price": "£2,495.00",
+      "image": "stock-images/198837852071.jpg",
+      "subtitle": "service £20 rd tax Apple Car Play",
+      "description": "2014 MINI HATCHBACK 1.5 Cooper D 3drOnly £20 a year road tax will come with private...",
+      "details": [
+        "2014",
+        "103,151 Miles",
+        "Hatchback",
+        "1496 ccm",
+        "Blue"
+      ]
+    },
+    {
+      "title": "2017 Peugeot 3008 1.6 BlueHDi 120 Active 5dr HATCHBACK Diesel Manual",
+      "link": "https://www.ebay.co.uk/itm/198837828108",
+      "price": "£4,795.00",
+      "image": "stock-images/198837828108.jpg",
+      "subtitle": "ULEZ compliant",
+      "description": "2017 PEUGEOT 3008 1.6 BlueHDi 120 Active 5dr drive spot on THE CAR DRIVES FAULTLESS...",
+      "details": [
+        "2017",
+        "111,338 Miles",
+        "Hatchback",
+        "1560 ccm",
+        "Blue"
+      ]
+    },
+    {
+      "title": "2015 Volkswagen Golf 2.0 TDI Match 5dr DSG HATCHBACK Diesel Automatic",
+      "link": "https://www.ebay.co.uk/itm/198837808377",
+      "price": "£3,595.00",
+      "image": "stock-images/198837808377.jpg",
+      "subtitle": "full service history cam belt done £35 rd tax year",
+      "description": "2015 VOLKSWAGEN GOLF 2.0 TDI Match 5dr DSG automatic mk7 £35 road tax years full...",
+      "details": [
+        "2015",
+        "162,121 Miles",
+        "Hatchback",
+        "1968 ccm",
+        "Silver"
+      ]
+    },
+    {
+      "title": "2019 Citroen C3 Aircross 1.2 PureTech 130 Flair 5dr MPV Petrol Manual",
+      "link": "https://www.ebay.co.uk/itm/198837791255",
+      "price": "£3,750.00",
+      "image": "stock-images/198837791255.jpg",
+      "subtitle": "hpi clear drive spot on no fault",
+      "description": "2019 CITROEN C3 AIRCROSS 1.2 PureTech 130 Flair 5dr service history drive spot on...",
+      "details": [
+        "2019",
+        "103,577 Miles",
+        "MPV",
+        "1199 ccm",
+        "Beige"
+      ]
+    },
+    {
+      "title": "2018 smart FORTWO COUPE 1.0 Passion 2dr COUPE Petrol Manual",
+      "link": "https://www.ebay.co.uk/itm/198837781132",
+      "price": "£2,495.00",
+      "image": "stock-images/198837781132.jpg",
+      "subtitle": "Black, 118,996 Miles",
+      "description": "2018 SMART FORTWO COUPE 1.0 Passion 2dr Euro 6 included 2 keys service history 1...",
+      "details": [
+        "2018",
+        "118,996 Miles",
+        "Coupe",
+        "999 ccm",
+        "Black"
+      ]
+    },
     {
       "title": "2017 Ford Mondeo 1.5 TDCi ECOnetic Titanium 5dr HATCHBACK Diesel Manual",
       "link": "https://www.ebay.co.uk/itm/198836000024",
@@ -117,6 +192,7 @@
       "details": [
         "2015",
         "101,232 Miles",
+        "MPV",
         "1997 ccm",
         "Grey"
       ]
