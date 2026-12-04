@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-04T09:22:36.497Z",
-  "total": 12,
+  "updatedAt": "2026-12-04T20:03:09.445Z",
+  "total": 13,
   "vehicles": [
+    {
+      "title": "2015 Vauxhall Vivaro 2700 1.6CDTI BiTurbo 120PS ecoFLEX H1 Van PANEL VAN Diesel",
+      "link": "https://www.ebay.co.uk/itm/198844765010",
+      "price": "£2,995.00",
+      "image": "stock-images/198844765010.jpg",
+      "subtitle": "no vat",
+      "description": "2015 VAUXHALL VIVARO 2700 1.6CDTI BiTurbo 120PS ecoFLEX H1 Van no vat drive spot...",
+      "details": [
+        "2015",
+        "159,985 Miles",
+        "1598 ccm",
+        "Blue"
+      ]
+    },
     {
       "title": "2014 MINI HATCHBACK 1.5 Cooper D 3dr HATCHBACK Diesel Manual",
       "link": "https://www.ebay.co.uk/itm/198837852071",
