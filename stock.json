@@ -1,22 +1,7 @@
 {
-  "updatedAt": "2026-12-10T21:35:44.522Z",
-  "total": 15,
+  "updatedAt": "2026-12-11T22:37:52.002Z",
+  "total": 13,
   "vehicles": [
-    {
-      "title": "2016 Mercedes-Benz A CLASS A180d SE Executive 5dr HATCHBACK Diesel Manual",
-      "link": "https://www.ebay.co.uk/itm/198860102105",
-      "price": "£3,995.00",
-      "image": "stock-images/198860102105.jpg",
-      "subtitle": "service history £20 road tax  ulez",
-      "description": "2016 MERCEDES-BENZ A CLASS A180d SE Executive 5dr ulez £20 road tax drive spot on...",
-      "details": [
-        "2016",
-        "104,112 Miles",
-        "Hatchback",
-        "1461 ccm",
-        "Blue"
-      ]
-    },
     {
       "title": "2016 SEAT Leon 1.6 TDI 110 SE 5dr DSG HATCHBACK Diesel Automatic",
       "link": "https://www.ebay.co.uk/itm/198860043111",
@@ -30,20 +15,6 @@
         "Hatchback",
         "1598 ccm",
         "White"
-      ]
-    },
-    {
-      "title": "2015 Vauxhall Vivaro 2700 1.6CDTI BiTurbo 120PS ecoFLEX H1 Van PANEL VAN Diesel",
-      "link": "https://www.ebay.co.uk/itm/198860018275",
-      "price": "£3,195.00",
-      "image": "stock-images/198860018275.jpg",
-      "subtitle": "no vat",
-      "description": "2015 VAUXHALL VIVARO 2700 1.6CDTI BiTurbo 120PS ecoFLEX H1 Van no vat drive spot...",
-      "details": [
-        "2015",
-        "159,985 Miles",
-        "1598 ccm",
-        "Blue"
       ]
     },
     {
