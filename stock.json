@@ -1,7 +1,82 @@
 {
-  "updatedAt": "2026-12-17T12:02:55.979Z",
-  "total": 10,
+  "updatedAt": "2026-12-17T21:36:48.215Z",
+  "total": 15,
   "vehicles": [
+    {
+      "title": "2013 Skoda Citigo 1.0 MPI 75 Elegance 5dr ASG HATCHBACK Petrol Manual",
+      "link": "https://www.ebay.co.uk/itm/198875536946",
+      "price": "£3,795.00",
+      "image": "stock-images/198875536946.jpg",
+      "subtitle": "AUTOMATIC IDEAL FIRST CAR £20 rd tax years",
+      "description": "2013 SKODA CITIGO 1.0 MPI 75 Elegance 5dr ASG AUTOMATIC. £20 rd tax years insurance...",
+      "details": [
+        "2013",
+        "95,998 Miles",
+        "Hatchback",
+        "999 ccm",
+        "Red"
+      ]
+    },
+    {
+      "title": "2019 Renault Clio 0.9 TCE 90 Iconic 5dr HATCHBACK Petrol Manual",
+      "link": "https://www.ebay.co.uk/itm/198875491615",
+      "price": "£3,295.00",
+      "image": "stock-images/198875491615.jpg",
+      "subtitle": "3 month warranty",
+      "description": "2019 RENAULT CLIO 0.9 TCE 90 Iconic 5dr Euro 6, Ulez, HPI Clear come with 3 month...",
+      "details": [
+        "2019",
+        "110,536 Miles",
+        "Hatchback",
+        "898 ccm",
+        "White"
+      ]
+    },
+    {
+      "title": "2015 Volkswagen Golf 2.0 TDI Match 5dr DSG HATCHBACK Diesel Automatic",
+      "link": "https://www.ebay.co.uk/itm/198875475649",
+      "price": "£3,695.00",
+      "image": "stock-images/198875475649.jpg",
+      "subtitle": "full service history cam belt done",
+      "description": "2015 VOLKSWAGEN GOLF 2.0 TDI Match 5dr DSG automatic mk7 £35 road tax years full...",
+      "details": [
+        "2015",
+        "161,898 Miles",
+        "Hatchback",
+        "1968 ccm",
+        "Silver"
+      ]
+    },
+    {
+      "title": "2016 Mercedes-Benz A CLASS A180d SE Executive 5dr HATCHBACK Diesel Manual",
+      "link": "https://www.ebay.co.uk/itm/198875459668",
+      "price": "£3,995.00",
+      "image": "stock-images/198875459668.jpg",
+      "subtitle": "service history £20 road tax  ulez",
+      "description": "2016 MERCEDES-BENZ A CLASS A180d SE Executive 5dr ulez £20 road tax drive spot on...",
+      "details": [
+        "2016",
+        "104,112 Miles",
+        "Hatchback",
+        "1461 ccm",
+        "Blue"
+      ]
+    },
+    {
+      "title": "2016 SEAT Leon 1.6 TDI 110 SE 5dr DSG automatic  HATCHBACK Diesel Automatic",
+      "link": "https://www.ebay.co.uk/itm/198875451962",
+      "price": "£3,995.00",
+      "image": "stock-images/198875451962.jpg",
+      "subtitle": "ULEZ COMPLIANT automatic",
+      "description": "2016 SEAT LEON 1.6 TDI 110 SE 5dr DSG DSG automatic 20 road tax year ULEZ COMPLIANT...",
+      "details": [
+        "2016",
+        "127,621 Miles",
+        "Hatchback",
+        "1598 ccm",
+        "White"
+      ]
+    },
     {
       "title": "2014 MINI HATCHBACK 1.5 Cooper D 3dr HATCHBACK Diesel Manual",
       "link": "https://www.ebay.co.uk/itm/198837852071",
