@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-22T13:09:22.250Z",
-  "total": 15,
+  "updatedAt": "2026-12-22T22:37:27.124Z",
+  "total": 16,
   "vehicles": [
+    {
+      "title": "2018 Mercedes-Benz A CLASS A180d Sport Executive 5dr Auto HATCHBACK Diesel Autom",
+      "link": "https://www.ebay.co.uk/itm/198885942046",
+      "price": "£6,995.00",
+      "image": "stock-images/198885942046.jpg",
+      "subtitle": "Automatic  Must See Euro 6 3 month warranty",
+      "description": "2018 MERCEDES-BENZ A CLASS A180d 1.5 diesel engine Executive 5dr Automatic come with...",
+      "details": [
+        "2018",
+        "125,477 Miles",
+        "Hatchback",
+        "1461 ccm",
+        "Black"
+      ]
+    },
     {
       "title": "2013 Skoda Citigo 1.0 MPI 75 Elegance 5dr ASG HATCHBACK Petrol Manual",
       "link": "https://www.ebay.co.uk/itm/198875536946",
