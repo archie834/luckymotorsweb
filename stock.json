@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T22:37:27.124Z",
-  "total": 16,
+  "updatedAt": "2026-12-23T12:51:48.023Z",
+  "total": 15,
   "vehicles": [
     {
       "title": "2018 Mercedes-Benz A CLASS A180d Sport Executive 5dr Auto HATCHBACK Diesel Autom",
@@ -30,21 +30,6 @@
         "Hatchback",
         "999 ccm",
         "Red"
-      ]
-    },
-    {
-      "title": "2019 Renault Clio 0.9 TCE 90 Iconic 5dr HATCHBACK Petrol Manual",
-      "link": "https://www.ebay.co.uk/itm/198875491615",
-      "price": "£3,295.00",
-      "image": "stock-images/198875491615.jpg",
-      "subtitle": "3 month warranty",
-      "description": "2019 RENAULT CLIO 0.9 TCE 90 Iconic 5dr Euro 6, Ulez, HPI Clear come with 3 month...",
-      "details": [
-        "2019",
-        "110,536 Miles",
-        "Hatchback",
-        "898 ccm",
-        "White"
       ]
     },
     {
