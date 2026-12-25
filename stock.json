@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-25T12:48:30.796Z",
+  "updatedAt": "2026-12-25T22:17:02.933Z",
   "total": 14,
   "vehicles": [
+    {
+      "title": "2019 Renault Clio Iconic 5dr HATCHBACK Petrol Manual",
+      "link": "https://www.ebay.co.uk/itm/198891887084",
+      "price": "£3,295.00",
+      "image": "stock-images/198891887084.jpg",
+      "subtitle": "3 month warranty",
+      "description": "2019 RENAULT CLIO 0.9 TCE 90 Iconic 5dr Euro 6, Ulez, HPI Clear come with 3 month...",
+      "details": [
+        "2019",
+        "110,536 Miles",
+        "Hatchback",
+        "898 ccm",
+        "White"
+      ]
+    },
     {
       "title": "2018 Mercedes-Benz A CLASS A180d Sport Executive 5dr Auto HATCHBACK Diesel Autom",
       "link": "https://www.ebay.co.uk/itm/198885942046",
@@ -105,21 +120,6 @@
         "MPV",
         "1199 ccm",
         "Beige"
-      ]
-    },
-    {
-      "title": "2017 Ford Mondeo 1.5 TDCi ECOnetic Titanium 5dr HATCHBACK Diesel Manual",
-      "link": "https://www.ebay.co.uk/itm/198836000024",
-      "price": "£2,995.00",
-      "image": "stock-images/198836000024.jpg",
-      "subtitle": "full service history cam belt been done £20 TAX",
-      "description": "2017 FORD MONDEO 1.5 TDCi ECOnetic Titanium 5dr £20 TAX years full service history...",
-      "details": [
-        "2017",
-        "155,998 Miles",
-        "Hatchback",
-        "1499 ccm",
-        "White"
       ]
     },
     {
