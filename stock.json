@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T14:08:28.045Z",
-  "total": 14,
+  "updatedAt": "2027-01-01T22:59:14.251Z",
+  "total": 12,
   "vehicles": [
     {
       "title": "2015 Vauxhall Corsa 1.2 Excite 5dr [AC] HATCHBACK Petrol Manual",
@@ -108,21 +108,6 @@
       ]
     },
     {
-      "title": "2016 SEAT Leon 1.6 TDI 110 SE 5dr DSG automatic  HATCHBACK Diesel Automatic",
-      "link": "https://www.ebay.co.uk/itm/198875451962",
-      "price": "£3,995.00",
-      "image": "stock-images/198875451962.jpg",
-      "subtitle": "ULEZ COMPLIANT automatic",
-      "description": "2016 SEAT LEON 1.6 TDI 110 SE 5dr DSG DSG automatic 20 road tax year ULEZ COMPLIANT...",
-      "details": [
-        "2016",
-        "127,621 Miles",
-        "Hatchback",
-        "1598 ccm",
-        "White"
-      ]
-    },
-    {
       "title": "2017 Peugeot 3008 1.6 BlueHDi 120 Active 5dr HATCHBACK Diesel Manual",
       "link": "https://www.ebay.co.uk/itm/198837828108",
       "price": "£4,795.00",
@@ -179,21 +164,6 @@
         "91,464 Miles",
         "Estate",
         "2143 ccm",
-        "Red"
-      ]
-    },
-    {
-      "title": "2016 Toyota AYGO 1.0 VVT-i X-Play 3dr HATCHBACK Petrol Manual",
-      "link": "https://www.ebay.co.uk/itm/198818910028",
-      "price": "£2,850.00",
-      "image": "stock-images/198818910028.jpg",
-      "subtitle": "full service history 2key £20 road tax",
-      "description": "2016 TOYOTA AYGO 1.0 VVT-i X-Play 3dr this vehicle is equipped with a 1.0-litre petrol...",
-      "details": [
-        "2016",
-        "117,226 Miles",
-        "Hatchback",
-        "998 ccm",
         "Red"
       ]
     },
