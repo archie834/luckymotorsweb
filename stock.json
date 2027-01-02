@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2027-01-01T22:59:14.251Z",
-  "total": 12,
+  "updatedAt": "2027-01-02T12:46:37.879Z",
+  "total": 13,
   "vehicles": [
+    {
+      "title": "2014 MINI Hatch 1.5 Cooper D 3dr HATCHBACK Diesel Manual",
+      "link": "https://www.ebay.co.uk/itm/198908287977",
+      "price": "£2,350.00",
+      "image": "stock-images/198908287977.jpg",
+      "subtitle": "service history £20 rd tax Apple Car Play",
+      "description": "2014 MINI HATCHBACK 1.5 Cooper D 3drOnly £20 a year road tax will come with private...",
+      "details": [
+        "103,151 Miles",
+        "Hatchback",
+        "1496 ccm",
+        "Blue"
+      ]
+    },
     {
       "title": "2015 Vauxhall Corsa 1.2 Excite 5dr [AC] HATCHBACK Petrol Manual",
       "link": "https://www.ebay.co.uk/itm/198904287050",
